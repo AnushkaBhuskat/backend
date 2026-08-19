@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Junior Intern Onboarding: Backend Engineering with Python & FastAPI</title>
-  <meta name="description" content="A comprehensive, mentor-guided 10-slide presentation deck designed for introducing backend engineering to junior interns.">
+  <title>Backend Development with Python & FastAPI</title>
+  <meta name="description" content="A comprehensive presentation deck covering Backend Development architecture, REST API fundamentals, and Python FastAPI.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,18 +19,14 @@
   <!-- Top Navigation Controls Bar -->
   <header class="top-nav">
     <div class="nav-brand">
-      <div class="brand-icon">🎓</div>
-      <div class="brand-text">Intern Onboarding <span style="font-weight: 300; opacity: 0.7;">| Backend & FastAPI</span></div>
+      <div class="brand-icon">⚙️</div>
+      <div class="brand-text">Backend Architecture <span style="font-weight: 300; opacity: 0.7;">| Python & FastAPI</span></div>
     </div>
     
     <div class="nav-controls">
-      <!-- Brightness / Theme Toggle Button (Replaced Timer) -->
+      <!-- Brightness / Theme Toggle Button -->
       <button class="nav-btn" id="btnTheme" title="Toggle Brightness / Light Theme">
         ☀️ <span id="themeBtnText">Brightness</span>
-      </button>
-
-      <button class="nav-btn active" id="btnNotes" title="Toggle Presenter Speaker Notes for Mentors (Hotkey: N)">
-        🎙️ <span>Mentor Notes</span> <span class="key-hint">N</span>
       </button>
       
       <button class="nav-btn" id="btnOverview" title="View All Slides Grid (Hotkey: G)">
@@ -47,291 +43,333 @@
   <main class="deck-container">
     <div class="slides-wrapper" id="slidesWrapper">
 
-      <!-- ================= SLIDE 1: Welcome & Onboarding ================= -->
+      <!-- ================= SLIDE 1: Introduction ================= -->
       <section class="slide active" id="slide-1">
-        <div class="slide-header" style="text-align: center; margin-bottom: 2.5rem;">
-          <span class="slide-tag">Junior Intern Onboarding Guide</span>
+        <div class="slide-header" style="text-align: center; margin-bottom: 2.2rem;">
+          <span class="slide-tag">Backend Engineering & FastAPI</span>
           <h1 class="slide-title" style="font-size: 3.2rem; margin-top: 0.5rem;">
-            Welcome to <span class="highlight">Backend Engineering!</span>
+            Introduction to <span class="highlight">Backend Development</span>
           </h1>
           <p class="slide-subtitle" style="margin: 0.75rem auto 0; font-size: 1.25rem;">
-            Your Practical Guide to Building Modern Web APIs with <strong>Python & FastAPI</strong>
+            A Technical Overview of Web Architecture, RESTful APIs, and <strong>Python FastAPI</strong>
           </p>
         </div>
 
         <div class="slide-body">
           <div class="grid-3" style="max-width: 1050px; margin: 0 auto; width: 100%;">
             <div class="card" style="text-align: center;">
-              <div class="card-icon" style="margin: 0 auto 1rem; color: var(--primary-cyan);">🎯</div>
-              <h3 class="card-title">What You'll Learn</h3>
-              <p class="card-desc">How server systems handle user traffic, communicate with databases, and return API data.</p>
+              <div class="card-icon" style="margin: 0 auto 1rem; color: var(--primary-cyan);">🧠</div>
+              <h3 class="card-title">Backend Architecture</h3>
+              <p class="card-desc">Server-side logic, HTTP request routing, authentication, business rules, and database systems.</p>
             </div>
             <div class="card" style="text-align: center;">
-              <div class="card-icon" style="margin: 0 auto 1rem; color: var(--accent-purple);">🛠️</div>
-              <h3 class="card-title">Our Stack</h3>
-              <p class="card-desc">Python 3.10+, FastAPI, Pydantic, PostgreSQL, Uvicorn, and Git workflow.</p>
+              <div class="card-icon" style="margin: 0 auto 1rem; color: var(--accent-purple);">⚡</div>
+              <h3 class="card-title">FastAPI Framework</h3>
+              <p class="card-desc">A high-performance Python web framework used to build backend logic and APIs.</p>
             </div>
             <div class="card" style="text-align: center;">
-              <div class="card-icon" style="margin: 0 auto 1rem; color: var(--accent-emerald);">🤝</div>
-              <h3 class="card-title">Internship Goals</h3>
-              <p class="card-desc">Write production code, build real API endpoints, learn code reviews, and ship features.</p>
+              <div class="card-icon" style="margin: 0 auto 1rem; color: var(--accent-emerald);">🎯</div>
+              <h3 class="card-title">Core Learning Goals</h3>
+              <p class="card-desc">Master backend concepts, understand API communication, and build system endpoints.</p>
             </div>
           </div>
 
-          <div style="margin-top: 2.5rem; text-align: center; display: flex; justify-content: center; gap: 1rem; align-items: center;">
+          <div style="margin-top: 2.2rem; text-align: center; display: flex; justify-content: center; gap: 1rem; align-items: center;">
             <span style="font-size: 0.9rem; color: var(--text-sub);">Controls:</span>
             <span class="key-hint">← / → Arrow Keys</span>
             <span class="key-hint">Space</span>
-            <span class="key-hint">N = Mentor Notes</span>
-            <span class="key-hint">G = Slide Grid</span>
+            <span class="key-hint">☀️ Brightness</span>
           </div>
-        </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 1):</strong><br>
-          "Welcome to the team! Today, we're going to demystify backend engineering. By the end of this session, you'll understand what happens behind the scenes when a user taps a button on their phone, how our APIs work, and how you will write your very first FastAPI endpoint this week. Don't worry about memorizing everything right now—I'm here to mentor you every step of the way!"
         </div>
       </section>
 
-      <!-- ================= SLIDE 2: What is Backend? Real World Analogy ================= -->
+      <!-- ================= SLIDE 2: Definition of Backend Development ================= -->
       <section class="slide" id="slide-2">
         <div class="slide-header">
-          <span class="slide-tag">01. The Big Picture</span>
-          <h2 class="slide-title">What Does a <span class="highlight">Backend Developer Do?</span></h2>
-          <p class="slide-subtitle">The Restaurant Analogy: Kitchen (Backend) vs Dining Area (Frontend).</p>
+          <span class="slide-tag">01. Core Architecture</span>
+          <h2 class="slide-title">Definition of <span class="highlight">Backend Development</span></h2>
+          <p class="slide-subtitle">Understanding server-side systems, API gateways, and data persistence layers.</p>
         </div>
 
         <div class="slide-body">
           <div class="grid-2">
             <div>
+              <div class="card" style="margin-bottom: 1rem; background: rgba(0, 242, 254, 0.08); border-color: var(--glass-border-bright);">
+                <h3 class="card-title" style="color: var(--primary-cyan);">📖 Definition of Backend Engineering</h3>
+                <p class="card-desc" style="font-size: 1.05rem; color: var(--text-main); line-height: 1.6;">
+                  <strong>Backend Development</strong> refers to the server-side architecture responsible for handling incoming network requests, executing business logic, processing authentication, and managing persistent data storage in databases.
+                </p>
+              </div>
+
               <ul class="custom-list">
                 <li>
-                  <div class="list-icon">🍽️</div>
+                  <div class="list-icon">📱</div>
                   <div>
-                    <strong>Frontend (Dining Room)</strong><br>
-                    <span style="font-size: 0.9rem; color: var(--text-sub);">The UI, buttons, animations, and screens the user interacts with.</span>
+                    <strong>Client Layer:</strong> User interfaces (React, Web Browsers, iOS/Android Apps) that issue HTTP requests.
                   </div>
                 </li>
                 <li>
-                  <div class="list-icon">🧑‍🍳</div>
+                  <div class="list-icon">🔌</div>
                   <div>
-                    <strong>Backend (The Kitchen)</strong><br>
-                    <span style="font-size: 0.9rem; color: var(--text-sub);">Takes the order (HTTP Request), prepares ingredients (Business Logic), queries pantry (Database), and serves dish (JSON Response).</span>
+                    <strong>API Gateway / Routing:</strong> Endpoint handlers that parse payloads, status codes, and HTTP headers.
                   </div>
                 </li>
                 <li>
-                  <div class="list-icon">🔐</div>
+                  <div class="list-icon">⚙️</div>
                   <div>
-                    <strong>Security & Validation</strong><br>
-                    <span style="font-size: 0.9rem; color: var(--text-sub);">Verifying payments, checking login tokens (JWT), and making sure bad data never corrupts the database.</span>
+                    <strong>Application Server:</strong> The core computing environment executing Python scripts and business logic.
+                  </div>
+                </li>
+                <li>
+                  <div class="list-icon">🗄️</div>
+                  <div>
+                    <strong>Database Persistence:</strong> Relational (PostgreSQL, MySQL) or NoSQL (MongoDB, Redis) storage engines.
                   </div>
                 </li>
               </ul>
             </div>
 
-            <!-- Architecture Diagram Widget -->
+            <!-- Architecture Flow Diagram -->
             <div>
               <div class="arch-diagram">
                 <div class="arch-node">
                   <div style="font-size: 1.8rem;">📱</div>
-                  <div class="arch-node-title">User App</div>
-                  <div style="font-size: 0.75rem; color: var(--text-sub);">React / iOS / Android</div>
+                  <div class="arch-node-title">Client</div>
+                  <div style="font-size: 0.75rem; color: var(--text-sub);">UI Layer</div>
                 </div>
 
                 <div class="arch-arrow">
-                  <span>1. POST /order</span>
+                  <span>HTTP Request</span>
                   <div class="arrow-line"></div>
-                  <span>4. 201 Created</span>
+                  <span>JSON Payload</span>
                 </div>
 
                 <div class="arch-node highlighted">
                   <div style="font-size: 1.8rem;">⚙️</div>
-                  <div class="arch-node-title">FastAPI Backend</div>
-                  <div style="font-size: 0.75rem; color: var(--primary-cyan);">Business Rules & Auth</div>
+                  <div class="arch-node-title">FastAPI Server</div>
+                  <div style="font-size: 0.75rem; color: var(--primary-cyan);">Business Logic</div>
                 </div>
 
                 <div class="arch-arrow">
-                  <span>2. SQL INSERT</span>
+                  <span>SQL Query</span>
                   <div class="arrow-line"></div>
-                  <span>3. OK</span>
+                  <span>Data Rows</span>
                 </div>
 
                 <div class="arch-node">
                   <div style="font-size: 1.8rem;">🗄️</div>
-                  <div class="arch-node-title">PostgreSQL</div>
-                  <div style="font-size: 0.75rem; color: var(--text-sub);">Orders Table</div>
+                  <div class="arch-node-title">Database</div>
+                  <div style="font-size: 0.75rem; color: var(--text-sub);">Persistence</div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 2):</strong><br>
-          "Think of a backend as a restaurant kitchen. The waiter (API) takes a customer's order and brings it back to the kitchen (our FastAPI server). As backend engineers, our job is to ensure the food (data) is prepared safely, accurate according to the recipe (business logic), stored properly in the fridge (database), and sent back quickly without crashing!"
-        </div>
       </section>
 
-      <!-- ================= SLIDE 3: Web Protocols & HTTP Basics ================= -->
+      <!-- ================= SLIDE 3: REST & HTTP Fundamentals ================= -->
       <section class="slide" id="slide-3">
         <div class="slide-header">
-          <span class="slide-tag">02. Web Communication</span>
-          <h2 class="slide-title">HTTP & REST APIs <span class="highlight">Crash Course</span></h2>
-          <p class="slide-subtitle">The standard vocabulary every backend intern must master.</p>
+          <span class="slide-tag">02. Protocol Standards</span>
+          <h2 class="slide-title">REST API & <span class="highlight">HTTP Protocol Fundamentals</span></h2>
+          <p class="slide-subtitle">Standard HTTP methods and status code specifications.</p>
         </div>
 
         <div class="slide-body">
           <div class="grid-2">
-            <!-- Left: HTTP Verbs -->
+            <!-- HTTP Verbs -->
             <div class="card">
-              <h3 class="card-title" style="color: var(--primary-cyan); margin-bottom: 1rem;">📌 Common HTTP Verbs</h3>
+              <h3 class="card-title" style="color: var(--primary-cyan); margin-bottom: 0.8rem;">📌 Standard HTTP Methods</h3>
               <ul class="custom-list">
                 <li>
                   <span class="badge-pill badge-fastapi">GET</span>
-                  <span><strong>Fetch Data</strong> (e.g. <code>GET /users/123</code> - View user profile)</span>
+                  <span><strong>Retrieve Data:</strong> Fetch resource representation (e.g., <code>GET /api/v1/users/42</code>)</span>
                 </li>
                 <li>
                   <span class="badge-pill badge-django">POST</span>
-                  <span><strong>Create Data</strong> (e.g. <code>POST /users</code> - Register new account)</span>
+                  <span><strong>Create Data:</strong> Submit new record payload (e.g., <code>POST /api/v1/users</code>)</span>
                 </li>
                 <li>
                   <span class="badge-pill badge-flask">PUT / PATCH</span>
-                  <span><strong>Update Data</strong> (e.g. <code>PATCH /users/123</code> - Change email)</span>
+                  <span><strong>Update Data:</strong> Replace or update resource fields (e.g., <code>PATCH /api/v1/users/42</code>)</span>
                 </li>
                 <li>
                   <span class="badge-pill" style="background: rgba(244, 63, 94, 0.2); color: var(--accent-rose); border: 1px solid rgba(244, 63, 94, 0.4);">DELETE</span>
-                  <span><strong>Remove Data</strong> (e.g. <code>DELETE /users/123</code> - Delete account)</span>
+                  <span><strong>Remove Data:</strong> Delete record from system (e.g., <code>DELETE /api/v1/users/42</code>)</span>
                 </li>
               </ul>
             </div>
 
-            <!-- Right: Status Codes Interns Need -->
+            <!-- Status Codes -->
             <div class="card">
-              <h3 class="card-title" style="color: var(--accent-purple); margin-bottom: 1rem;">🚨 Status Codes You Will See Daily</h3>
+              <h3 class="card-title" style="color: var(--accent-purple); margin-bottom: 0.8rem;">🚨 HTTP Response Status Codes</h3>
               <ul class="custom-list">
                 <li>
-                  <strong style="color: var(--accent-emerald);">200 / 201 Success:</strong> Request succeeded or resource created.
+                  <strong style="color: var(--accent-emerald);">200 OK / 201 Created:</strong> Successful execution and resource instantiation.
                 </li>
                 <li>
-                  <strong style="color: var(--accent-amber);">400 / 422 Client Error:</strong> Bad request syntax or validation failed.
+                  <strong style="color: var(--accent-amber);">400 Bad Request / 422 Unprocessable:</strong> Invalid request format or validation failure.
                 </li>
                 <li>
-                  <strong style="color: var(--accent-amber);">401 / 403 Security:</strong> User is unauthenticated or unauthorized.
+                  <strong style="color: var(--accent-amber);">401 Unauthorized / 403 Forbidden:</strong> Authentication or authorization denial.
                 </li>
                 <li>
-                  <strong style="color: var(--accent-amber);">404 Not Found:</strong> Resource URL or database record does not exist.
+                  <strong style="color: var(--accent-amber);">404 Not Found:</strong> Requested URL resource endpoint does not exist.
                 </li>
                 <li>
-                  <strong style="color: var(--accent-rose);">500 Internal Error:</strong> Unhandled Python crash in backend code!
+                  <strong style="color: var(--accent-rose);">500 Internal Server Error:</strong> Unhandled exception on backend service.
                 </li>
               </ul>
             </div>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 3):</strong><br>
-          "When you debug an issue during your internship, your first clue is ALWAYS the HTTP Status Code. If you see a `422`, it means Pydantic rejected the JSON body because a field was invalid. If you see a `500`, it means your Python code threw an unhandled exception. Learning to read these status codes will save you hours of debugging!"
-        </div>
       </section>
 
-      <!-- ================= SLIDE 4: Why Python for Backend? ================= -->
+      <!-- ================= SLIDE 4: FastAPI – Backend Framework ================= -->
       <section class="slide" id="slide-4">
         <div class="slide-header">
-          <span class="slide-tag">03. Language Stack</span>
-          <h2 class="slide-title">Why We Use <span class="highlight">Python for Backend</span></h2>
-          <p class="slide-subtitle">Why Python is the ultimate language for learning and building production APIs.</p>
+          <span class="slide-tag">03. Framework Specification</span>
+          <h2 class="slide-title">FastAPI – <span class="highlight">Backend Framework</span></h2>
+          <p class="slide-subtitle">Role, key features, and request lifecycle in our system.</p>
         </div>
 
         <div class="slide-body">
-          <div class="grid-2">
-            <div class="card">
-              <div class="card-icon" style="color: var(--primary-cyan);">📖</div>
-              <h3 class="card-title">1. Readability & Clean Code</h3>
-              <p class="card-desc">Python reads almost like pseudocode. As an intern, you spend less time wrestling with complex language boilerplate and more time solving actual engineering problems.</p>
-            </div>
+          <!-- What is FastAPI? Card -->
+          <div class="card" style="margin-bottom: 1.25rem; background: rgba(0, 242, 254, 0.08); border-color: var(--glass-border-bright);">
+            <h3 class="card-title" style="color: var(--primary-cyan); display: flex; align-items: center; gap: 0.5rem;">
+              <span>📖</span> What is FastAPI?
+            </h3>
+            <p class="card-desc" style="font-size: 1.1rem; color: var(--text-main); line-height: 1.6;">
+              <strong>FastAPI</strong> is a Python framework used to build the backend and APIs of our system. It receives requests from the frontend, processes them, communicates with the database, and sends the required response back.
+            </p>
+          </div>
 
-            <div class="card">
-              <div class="card-icon" style="color: var(--accent-purple);">📦</div>
-              <h3 class="card-title">2. Massive Ecosystem</h3>
-              <p class="card-desc">Need database ORMs, background queues, AI integration, or authentication? Python has battle-tested packages (SQLAlchemy, Celery, PyJWT, OpenAI) ready to use.</p>
-            </div>
+          <!-- Key Features Grid (4 Columns) -->
+          <div style="margin-bottom: 1.25rem;">
+            <h3 style="font-size: 1rem; font-weight: 700; color: var(--text-sub); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.75rem;">
+              Key Features
+            </h3>
+            <div class="grid-4">
+              <div class="card" style="padding: 1.1rem;">
+                <div style="font-size: 1.3rem; margin-bottom: 0.3rem;">⚡</div>
+                <h4 class="card-title" style="font-size: 1.05rem; color: var(--primary-cyan);">Fast & Efficient</h4>
+                <p class="card-desc" style="font-size: 0.88rem;">Uses asynchronous processing to handle multiple requests efficiently.</p>
+              </div>
 
-            <div class="card">
-              <div class="card-icon" style="color: var(--accent-emerald);">⚡</div>
-              <h3 class="card-title">3. Async / Await Concurrency</h3>
-              <p class="card-desc">Modern Python handles thousands of concurrent HTTP requests asynchronously without blocking the main event loop, making it hyper-scalable.</p>
-            </div>
+              <div class="card" style="padding: 1.1rem;">
+                <div style="font-size: 1.3rem; margin-bottom: 0.3rem;">🔄</div>
+                <h4 class="card-title" style="font-size: 1.05rem; color: var(--accent-purple);">REST API Support</h4>
+                <p class="card-desc" style="font-size: 0.88rem;">Provides APIs that allow the frontend and backend to communicate with each other.</p>
+              </div>
 
-            <div class="card">
-              <div class="card-icon" style="color: var(--accent-amber);">💼</div>
-              <h3 class="card-title">4. High Industry Demand</h3>
-              <p class="card-desc">Mastering Python backend development opens doors across tech companies, startups, data science engineering, and AI microservices.</p>
+              <div class="card" style="padding: 1.1rem;">
+                <div style="font-size: 1.3rem; margin-bottom: 0.3rem;">✅</div>
+                <h4 class="card-title" style="font-size: 1.05rem; color: var(--accent-emerald);">Data Validation</h4>
+                <p class="card-desc" style="font-size: 0.88rem;">Uses Pydantic to check whether the received data is correct and in the required format.</p>
+              </div>
+
+              <div class="card" style="padding: 1.1rem;">
+                <div style="font-size: 1.3rem; margin-bottom: 0.3rem;">📖</div>
+                <h4 class="card-title" style="font-size: 1.05rem; color: var(--accent-amber);">Automatic Documentation</h4>
+                <p class="card-desc" style="font-size: 0.88rem;">Automatically provides Swagger UI and ReDoc for viewing and testing APIs.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role in Our System Flow Banner -->
+          <div class="card banner-flow-card">
+            <div style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--primary-cyan); margin-bottom: 0.5rem;">
+              Role in Our System
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+              <span>Frontend</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span style="color: var(--primary-cyan); background: rgba(0, 242, 254, 0.15); padding: 0.2rem 0.6rem; border-radius: 6px; border: 1px solid rgba(0, 242, 254, 0.4);">FastAPI</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Backend Logic</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Database</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span style="color: var(--accent-emerald);">Response</span>
             </div>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 4):</strong><br>
-          "We chose Python for our backend stack because it strikes the perfect balance between developer velocity and performance. You will be able to turn an idea or Jira ticket into a working API endpoint very quickly. Plus, Python type hints give us static checking similar to TypeScript or Java!"
-        </div>
       </section>
 
-      <!-- ================= SLIDE 5: Introducing FastAPI ================= -->
+      <!-- ================= SLIDE 5: How FastAPI Handles a Request ================= -->
       <section class="slide" id="slide-5">
         <div class="slide-header">
-          <span class="slide-tag">04. Our Core Framework</span>
-          <h2 class="slide-title">Meet <span class="highlight">FastAPI</span></h2>
-          <p class="slide-subtitle">The framework you will be writing code in every day during your internship.</p>
+          <span class="slide-tag">04. Request Processing</span>
+          <h2 class="slide-title">How FastAPI <span class="highlight">Handles a Request</span></h2>
+          <p class="slide-subtitle">The step-by-step flow of a request through the backend system.</p>
         </div>
 
         <div class="slide-body">
-          <div class="grid-4">
-            <div class="card" style="text-align: center;">
-              <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">📄</div>
-              <h3 class="card-title" style="color: var(--primary-cyan);">Automatic Docs</h3>
-              <p class="card-desc">Go to <code>/docs</code> in your browser to test endpoints visually using built-in Swagger UI.</p>
+          <!-- 6 Step Cards Grid -->
+          <div class="grid-3" style="margin-bottom: 1.25rem;">
+            <div class="card" style="padding: 1.2rem;">
+              <div style="font-size: 1.2rem; font-weight: 800; color: var(--primary-cyan); margin-bottom: 0.3rem;">1️⃣ Client Sends Request</div>
+              <p class="card-desc" style="font-size: 0.9rem;">The user performs an action on the frontend, such as submitting a form or requesting data.</p>
             </div>
 
-            <div class="card" style="text-align: center;">
-              <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">🛡️</div>
-              <h3 class="card-title" style="color: var(--accent-purple);">Pydantic Validation</h3>
-              <p class="card-desc">FastAPI automatically validates incoming JSON schemas and rejects invalid data before your code runs.</p>
+            <div class="card" style="padding: 1.2rem;">
+              <div style="font-size: 1.2rem; font-weight: 800; color: var(--accent-purple); margin-bottom: 0.3rem;">2️⃣ FastAPI Receives Request</div>
+              <p class="card-desc" style="font-size: 0.9rem;">FastAPI identifies the requested API endpoint and HTTP method such as GET or POST.</p>
             </div>
 
-            <div class="card" style="text-align: center;">
-              <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">💡</div>
-              <h3 class="card-title" style="color: var(--accent-emerald);">Autocomplete & Types</h3>
-              <p class="card-desc">Your IDE (VS Code / PyCharm) will give you instant autocompletion for every request property and database model.</p>
+            <div class="card" style="padding: 1.2rem;">
+              <div style="font-size: 1.2rem; font-weight: 800; color: var(--accent-emerald); margin-bottom: 0.3rem;">3️⃣ Request Validation</div>
+              <p class="card-desc" style="font-size: 0.9rem;">The received data is checked to ensure that the required fields and data types are correct.</p>
             </div>
 
-            <div class="card" style="text-align: center;">
-              <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">🚀</div>
-              <h3 class="card-title" style="color: var(--accent-amber);">Blazing Speed</h3>
-              <p class="card-desc">Built on Starlette (web) and Pydantic (data), making it one of the fastest Python frameworks available.</p>
+            <div class="card" style="padding: 1.2rem;">
+              <div style="font-size: 1.2rem; font-weight: 800; color: var(--accent-amber); margin-bottom: 0.3rem;">4️⃣ Business Logic</div>
+              <p class="card-desc" style="font-size: 0.9rem;">The backend processes the request according to the application's rules and requirements.</p>
+            </div>
+
+            <div class="card" style="padding: 1.2rem;">
+              <div style="font-size: 1.2rem; font-weight: 800; color: var(--primary-cyan); margin-bottom: 0.3rem;">5️⃣ Database Operation</div>
+              <p class="card-desc" style="font-size: 0.9rem;">FastAPI communicates with the database to retrieve, insert, update, or delete required data.</p>
+            </div>
+
+            <div class="card" style="padding: 1.2rem;">
+              <div style="font-size: 1.2rem; font-weight: 800; color: var(--accent-rose); margin-bottom: 0.3rem;">6️⃣ Response to Client</div>
+              <p class="card-desc" style="font-size: 0.9rem;">The processed result is returned to the frontend, usually in JSON format.</p>
             </div>
           </div>
 
-          <div style="margin-top: 2rem; background: rgba(0, 242, 254, 0.06); border: 1px solid var(--glass-border-bright); padding: 1.25rem 1.5rem; border-radius: 12px; display: flex; align-items: center; gap: 1rem;">
-            <div style="font-size: 1.8rem;">💡</div>
-            <div style="font-size: 0.95rem; color: var(--text-main);">
-              <strong>Intern Advantage:</strong> With FastAPI, you get interactive documentation out of the box! You don't need Postman just to test your work—just open <code>http://127.0.0.1:8000/docs</code> in your browser!
+          <!-- Request Flow Banner -->
+          <div class="card banner-flow-card">
+            <div style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--primary-cyan); margin-bottom: 0.5rem;">
+              Request Flow
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.95rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span>User Action</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Frontend</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span style="color: var(--primary-cyan); background: rgba(0, 242, 254, 0.15); padding: 0.15rem 0.5rem; border-radius: 4px; border: 1px solid rgba(0, 242, 254, 0.4);">FastAPI Endpoint</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Validation</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Business Logic</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Database</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>JSON Response</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span style="color: var(--accent-emerald);">Frontend</span>
             </div>
           </div>
-        </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 5):</strong><br>
-          "One of the reasons you'll love working with FastAPI is the automatic Swagger documentation. As soon as you write a Python function with `@app.get('/items')`, FastAPI instantly updates the `/docs` page where you can test your endpoint with live data right in the browser!"
         </div>
       </section>
 
-      <!-- ================= SLIDE 6: Framework Matrix ================= -->
+      <!-- ================= SLIDE 6: FastAPI vs Flask vs Django ================= -->
       <section class="slide" id="slide-6">
         <div class="slide-header">
-          <span class="slide-tag">05. Tool Selection</span>
+          <span class="slide-tag">05. Architectural Comparison</span>
           <h2 class="slide-title">FastAPI vs <span class="highlight">Flask vs Django</span></h2>
-          <p class="slide-subtitle">Understanding where FastAPI shines in the Python ecosystem.</p>
+          <p class="slide-subtitle">Comparing key features, performance, database support, and advantages across Python web frameworks.</p>
         </div>
 
         <div class="slide-body">
@@ -339,111 +377,125 @@
             <table class="comp-table">
               <thead>
                 <tr>
-                  <th>Framework Feature</th>
-                  <th>FastAPI (Our Choice)</th>
+                  <th>Feature</th>
+                  <th>FastAPI</th>
                   <th>Flask</th>
                   <th>Django</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Best Used For</strong></td>
-                  <td><span class="badge-pill badge-fastapi">Modern REST APIs & Microservices</span></td>
-                  <td><span class="badge-pill badge-flask">Micro-apps & Small Prototypes</span></td>
-                  <td><span class="badge-pill badge-django">Monolithic Fullstack Apps</span></td>
+                  <td><strong>Main Purpose</strong></td>
+                  <td><span class="badge-pill badge-fastapi">Building APIs</span></td>
+                  <td><span class="badge-pill badge-flask">Small web apps & APIs</span></td>
+                  <td><span class="badge-pill badge-django">Full web applications</span></td>
                 </tr>
                 <tr>
                   <td><strong>Performance</strong></td>
-                  <td>🚀 Ultra High (ASGI Starlette)</td>
-                  <td>⚡ Medium (WSGI)</td>
-                  <td>📦 Moderate (WSGI/ASGI)</td>
+                  <td>⚡ Very High</td>
+                  <td>🚀 High</td>
+                  <td>Moderate</td>
                 </tr>
                 <tr>
-                  <td><strong>Interactive OpenAPI Docs</strong></td>
-                  <td>✅ Automatic (Swagger & ReDoc)</td>
-                  <td>❌ Needs Manual Setup</td>
-                  <td>❌ Needs DRF Plugins</td>
+                  <td><strong>API Support</strong></td>
+                  <td>⭐ Excellent</td>
+                  <td>⭐ Good</td>
+                  <td>⭐ Good</td>
                 </tr>
                 <tr>
-                  <td><strong>Data Validation</strong></td>
-                  <td>✅ Built-in via Pydantic</td>
-                  <td>❌ Manual Parsing Required</td>
-                  <td>✅ Django Forms / DRF Serializers</td>
+                  <td><strong>Database</strong></td>
+                  <td>External tools</td>
+                  <td>External tools</td>
+                  <td>🗄️ Built-in ORM</td>
                 </tr>
                 <tr>
-                  <td><strong>Async Support</strong></td>
-                  <td>✅ Native (<code>async def</code>)</td>
-                  <td>❌ Limited / Third-party</td>
-                  <td>⚠️ Partial (ASGI added recently)</td>
+                  <td><strong>Best For</strong></td>
+                  <td>Modern APIs, AI/ML</td>
+                  <td>Small & flexible projects</td>
+                  <td>Large & complete applications</td>
+                </tr>
+                <tr>
+                  <td><strong>Key Advantage</strong></td>
+                  <td>Fast & modern</td>
+                  <td>Simple & lightweight</td>
+                  <td>Many built-in features</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 6):</strong><br>
-          "You might hear people talk about Django or Flask. Django is great for fullstack apps with built-in admin panels, and Flask is minimal for small scripts. But for building scalable, API-first services and microservices today, FastAPI is our team's standard choice."
-        </div>
       </section>
 
-      <!-- ================= SLIDE 7: Core FastAPI Concepts ================= -->
+      <!-- ================= SLIDE 7: Core Building Blocks of FastAPI Applications ================= -->
       <section class="slide" id="slide-7">
         <div class="slide-header">
-          <span class="slide-tag">06. Daily Concepts</span>
-          <h2 class="slide-title">4 Core Concepts <span class="highlight">You Will Use Daily</span></h2>
-          <p class="slide-subtitle">Master these four patterns to write any API endpoint during your internship.</p>
+          <span class="slide-tag">06. Core Architecture</span>
+          <h2 class="slide-title">Core Building Blocks of <span class="highlight">FastAPI Applications</span></h2>
+          <p class="slide-subtitle">Key components, their function, and why they are important.</p>
         </div>
 
         <div class="slide-body">
-          <div class="grid-2">
-            <div class="card">
-              <div class="card-icon" style="color: var(--primary-cyan);">📍</div>
-              <h3 class="card-title">1. Path vs Query Parameters</h3>
-              <p class="card-desc">
-                • <strong>Path Param:</strong> <code>/users/{user_id}</code> (Identifies a specific resource)<br>
-                • <strong>Query Param:</strong> <code>/users?role=admin&limit=10</code> (Filters or paginates results)
-              </p>
-            </div>
+          <!-- Component Table -->
+          <div class="comparison-table-wrapper" style="margin-bottom: 1.25rem;">
+            <table class="comp-table">
+              <thead>
+                <tr>
+                  <th>Component</th>
+                  <th>What it does</th>
+                  <th>Why it is important</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Routes</strong></td>
+                  <td>Define API endpoints and URLs</td>
+                  <td>Connects client requests to backend functions</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Path Operations</strong></td>
+                  <td>Handle HTTP methods like GET, POST, PUT, DELETE</td>
+                  <td>Performs specific API actions</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Pydantic Models</strong></td>
+                  <td>Define and validate input/output data</td>
+                  <td>Ensures correct and reliable data</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Dependency Injection</strong></td>
+                  <td>Provides shared resources like authentication or database connections</td>
+                  <td>Reduces repeated code and improves code organization</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-            <div class="card">
-              <div class="card-icon" style="color: var(--accent-purple);">📝</div>
-              <h3 class="card-title">2. Pydantic Schemas</h3>
-              <p class="card-desc">
-                Define the shape of incoming JSON data. Inherit from <code>BaseModel</code> to enforce types like <code>str</code>, <code>int</code>, <code>EmailStr</code>, and default values.
-              </p>
+          <!-- Basic Architecture Flow Banner -->
+          <div class="card banner-flow-card">
+            <div style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--primary-cyan); margin-bottom: 0.5rem;">
+              Basic Architecture
             </div>
-
-            <div class="card">
-              <div class="card-icon" style="color: var(--accent-emerald);">🧩</div>
-              <h3 class="card-title">3. Dependency Injection (<code>Depends</code>)</h3>
-              <p class="card-desc">
-                Reusable logic injected automatically into route functions (e.g., getting a Database Session or verifying a User Auth Token).
-              </p>
-            </div>
-
-            <div class="card">
-              <div class="card-icon" style="color: var(--accent-amber);">⚡</div>
-              <h3 class="card-title">4. Async Handler Functions</h3>
-              <p class="card-desc">
-                Use <code>async def</code> for route functions that wait for Database queries or external API calls so the server remains non-blocking.
-              </p>
+            <div style="font-family: var(--font-mono); font-size: 1.05rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
+              <span>Client</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span style="color: var(--primary-cyan); background: rgba(0, 242, 254, 0.15); padding: 0.2rem 0.6rem; border-radius: 6px; border: 1px solid rgba(0, 242, 254, 0.4);">API Route</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Validation</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span>Business Logic</span>
+              <span style="color: var(--primary-cyan);">→</span>
+              <span style="color: var(--accent-emerald);">Response</span>
             </div>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 7):</strong><br>
-          "Pay close attention to Path vs Query parameters. If you're fetching a specific record like user ID 42, put it in the URL path (`/users/42`). If you're filtering a list by status or searching, use query parameters (`/users?status=active`). You'll use this distinction in every ticket you pick up!"
-        </div>
       </section>
 
-      <!-- ================= SLIDE 8: Real Intern Code Walkthrough ================= -->
+      <!-- ================= SLIDE 8: Code Walkthrough ================= -->
       <section class="slide" id="slide-8">
         <div class="slide-header">
-          <span class="slide-tag">07. Hands-On Code</span>
-          <h2 class="slide-title">Code Walkthrough: <span class="highlight">Your First API Task</span></h2>
-          <p class="slide-subtitle">Building an Intern Task Management API Endpoint.</p>
+          <span class="slide-tag">07. Code Walkthrough</span>
+          <h2 class="slide-title">FastAPI Service <span class="highlight">Implementation</span></h2>
+          <p class="slide-subtitle">A production-ready HTTP POST endpoint with Pydantic payload validation.</p>
         </div>
 
         <div class="slide-body">
@@ -456,190 +508,175 @@
                   <div class="dot dot-yellow"></div>
                   <div class="dot dot-green"></div>
                 </div>
-                <div class="code-filename">app/routers/tasks.py</div>
+                <div class="code-filename">main.py</div>
                 <button class="copy-btn" onclick="copyCode(this)">Copy Code</button>
               </div>
-              <pre><code><span class="token-keyword">from</span> fastapi <span class="token-keyword">import</span> FastAPI, HTTPException, status
+              <pre><code><span class="token-keyword">from</span> fastapi <span class="token-keyword">import</span> FastAPI, status
 <span class="token-keyword">from</span> pydantic <span class="token-keyword">import</span> BaseModel, Field
 
-app = FastAPI(title=<span class="token-string">"Internship Task API"</span>)
+app = FastAPI(title=<span class="token-string">"Item Management API"</span>)
 
-<span class="token-comment"># 1. Define Request Body Schema</span>
-<span class="token-keyword">class</span> <span class="token-class">TaskCreate</span>(BaseModel):
-    title: <span class="token-type">str</span> = Field(..., example=<span class="token-string">"Fix login bug"</span>)
-    assignee: <span class="token-type">str</span> = Field(..., example=<span class="token-string">"Junior Intern"</span>)
-    priority: <span class="token-type">int</span> = Field(default=1, ge=1, le=5)
+<span class="token-comment"># 1. Define Pydantic Request Body Schema</span>
+<span class="token-keyword">class</span> <span class="token-class">Item</span>(BaseModel):
+    name: <span class="token-type">str</span> = Field(..., example=<span class="token-string">"Laptop"</span>)
+    price: <span class="token-type">float</span> = Field(..., gt=0)
+    in_stock: <span class="token-type">bool</span> = True
 
-<span class="token-comment"># 2. Define POST Endpoint</span>
-<span class="token-decorator">@app.post</span>(<span class="token-string">"/tasks/"</span>, status_code=status.HTTP_201_CREATED)
-<span class="token-keyword">async def</span> <span class="token-function">create_task</span>(task: <span class="token-type">TaskCreate</span>):
-    <span class="token-comment"># Simulate saving to database</span>
+<span class="token-comment"># 2. Define POST Route Operation</span>
+<span class="token-decorator">@app.post</span>(<span class="token-string">"/items/"</span>, status_code=status.HTTP_201_CREATED)
+<span class="token-keyword">async def</span> <span class="token-function">create_item</span>(item: <span class="token-type">Item</span>):
     <span class="token-keyword">return</span> {
         <span class="token-string">"status"</span>: <span class="token-string">"success"</span>,
-        <span class="token-string">"message"</span>: f<span class="token-string">"Task '{task.title}' assigned to {task.assignee}!"</span>,
-        <span class="token-string">"data"</span>: task
+        <span class="token-string">"data"</span>: item
     }</code></pre>
             </div>
 
-            <!-- Explanatory Cards -->
+            <!-- How to Run -->
             <div style="display: flex; flex-direction: column; gap: 1rem;">
               <div class="card" style="padding: 1.2rem;">
-                <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--primary-cyan); margin-bottom: 0.3rem;">
-                  <span>Step 1</span> Schema Definition
-                </div>
-                <p style="font-size: 0.88rem; color: var(--text-sub);">
-                  <code>TaskCreate</code> defines strict rules: <code>title</code> is required, <code>priority</code> must be between 1 and 5.
-                </p>
+                <h3 class="card-title" style="color: var(--primary-cyan); font-size: 1.05rem;">▶️ Running the Application</h3>
+                <ol style="margin-left: 1.2rem; font-size: 0.9rem; color: var(--text-main); line-height: 1.8;">
+                  <li>Install dependencies:<br><code>pip install fastapi uvicorn</code></li>
+                  <li>Execute ASGI server:<br><code>uvicorn main:app --reload</code></li>
+                  <li>Access Swagger UI:<br><code>http://127.0.0.1:8000/docs</code></li>
+                </ol>
               </div>
 
               <div class="card" style="padding: 1.2rem;">
-                <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--accent-purple); margin-bottom: 0.3rem;">
-                  <span>Step 2</span> Route Decorator
-                </div>
-                <p style="font-size: 0.88rem; color: var(--text-sub);">
-                  <code>@app.post("/tasks/")</code> registers the URL route and sets the success response status code to <code>201 Created</code>.
-                </p>
-              </div>
-
-              <div class="card" style="padding: 1.2rem;">
-                <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--accent-emerald); margin-bottom: 0.3rem;">
-                  <span>Step 3</span> Auto Serialization
-                </div>
-                <p style="font-size: 0.88rem; color: var(--text-sub);">
-                  FastAPI converts your returned Python dictionary directly into a valid JSON HTTP response!
-                </p>
+                <h3 class="card-title" style="color: var(--accent-emerald); font-size: 1.05rem;">🌐 Expected HTTP Response</h3>
+                <pre style="background: #080a10; padding: 0.6rem 0.8rem; border-radius: 6px; font-size: 0.85rem; color: var(--accent-emerald);"><code>{
+  "status": "success",
+  "data": {
+    "name": "Laptop",
+    "price": 999.99,
+    "in_stock": true
+  }
+}</code></pre>
               </div>
             </div>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 8):</strong><br>
-          "Look how concise this is! In just 15 lines, we defined a request model with validation constraints (`priority` between 1 and 5), created a POST route, handled the data asynchronously, and returned a formatted JSON response with a HTTP 201 status code!"
-        </div>
       </section>
 
-      <!-- ================= SLIDE 9: Interactive Sandbox & Debugging ================= -->
+      <!-- ================= SLIDE 9: Interactive Demo ================= -->
       <section class="slide" id="slide-9">
         <div class="slide-header">
-          <span class="slide-tag">08. Interactive Debugging Sandbox</span>
-          <h2 class="slide-title">Test Your Understanding: <span class="highlight">API Playground</span></h2>
-          <p class="slide-subtitle">Try sending valid vs invalid payloads to see how FastAPI validates incoming JSON.</p>
+          <span class="slide-tag">08. Live Interactive Simulation</span>
+          <h2 class="slide-title">Interactive Payload <span class="highlight">Validation Playground</span></h2>
+          <p class="slide-subtitle">Test sending valid vs invalid JSON payloads to see live Pydantic validation behavior.</p>
         </div>
 
         <div class="slide-body">
           <div class="api-tester-container">
-            <!-- Left: Request Editor -->
+            <!-- Left: Input Editor -->
             <div class="api-panel">
               <div class="panel-header">
-                <span>Incoming JSON Request</span>
-                <span class="http-method">POST /tasks/</span>
+                <span>Request Payload (JSON)</span>
+                <span class="http-method">POST /items/</span>
               </div>
               <textarea class="json-editor" id="jsonInput">{
-  "title": "Setup local FastAPI dev environment",
-  "assignee": "Alex Intern",
-  "priority": 1
+  "name": "Smartphone",
+  "price": 499.99,
+  "in_stock": true
 }</textarea>
               <div style="display: flex; gap: 0.5rem;">
                 <button class="send-api-btn" style="flex: 1;" onclick="runApiSimulation()">🚀 Execute Request</button>
-                <button class="nav-btn" style="padding: 0.5rem;" onclick="loadInvalidSample()" title="Load Bad Request Example">⚠️ Load Invalid Payload</button>
+                <button class="nav-btn" style="padding: 0.5rem;" onclick="loadInvalidSample()" title="Load Bad Request Example">⚠️ Test Invalid Payload</button>
               </div>
             </div>
 
-            <!-- Right: Simulated Output -->
+            <!-- Right: Output Box -->
             <div class="api-panel">
               <div class="panel-header">
-                <span>FastAPI Server Response</span>
-                <span id="responseStatus" class="badge-pill badge-fastapi">HTTP 201 Created</span>
+                <span>FastAPI Service Response</span>
+                <span id="responseStatus" class="badge-pill badge-fastapi">HTTP 200 OK</span>
               </div>
-              <div class="api-response-box" id="jsonOutput">// Click 'Execute Request' or 'Load Invalid Payload' to test validation...</div>
+              <div class="api-response-box" id="jsonOutput">// Click 'Execute Request' or 'Test Invalid Payload' to observe response...</div>
             </div>
           </div>
         </div>
-
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 9):</strong><br>
-          "Let's test this together! First click 'Execute Request' to see a successful HTTP 201 response. Then click 'Load Invalid Payload'—notice how setting `priority: 99` causes FastAPI to immediately return a 422 Error detailing EXACTLY which field broke the rule!"
-        </div>
       </section>
 
-      <!-- ================= SLIDE 10: Internship Action Plan ================= -->
+      <!-- ================= SLIDE 10: Summary & Production Roadmap ================= -->
       <section class="slide" id="slide-10">
         <div class="slide-header">
-          <span class="slide-tag">09. Action Plan</span>
-          <h2 class="slide-title">Your Internship <span class="highlight">Day 1 Checklist</span></h2>
-          <p class="slide-subtitle">Step-by-step roadmap to set up your environment and pick up your first ticket.</p>
+          <span class="slide-tag">09. Conclusion & Roadmap</span>
+          <h2 class="slide-title">Summary & <span class="highlight">Production Roadmap</span></h2>
+          <p class="slide-subtitle">Key takeaways and full architectural lifecycle steps for FastAPI applications.</p>
         </div>
 
         <div class="slide-body">
           <div class="grid-2">
-            <!-- Setup Checklist -->
+            <!-- Key Takeaways Card -->
             <div class="card">
-              <h3 class="card-title" style="color: var(--primary-cyan); margin-bottom: 1rem;">💻 Day 1 Setup Tasks</h3>
+              <h3 class="card-title" style="color: var(--primary-cyan); margin-bottom: 1rem;">📌 Key Takeaways</h3>
               <ul class="custom-list">
                 <li>
-                  <div class="list-icon">1</div>
-                  <span><strong>Clone Repo & Setup Venv:</strong><br><code>git clone & venv setup</code></span>
+                  <div class="list-icon">⚡</div>
+                  <span>FastAPI provides high-performance API development.</span>
                 </li>
                 <li>
-                  <div class="list-icon">2</div>
-                  <span><strong>Install Dependencies:</strong><br><code>pip install -r requirements.txt</code></span>
+                  <div class="list-icon">🔐</div>
+                  <span>Supports data validation, authentication, and security.</span>
                 </li>
                 <li>
-                  <div class="list-icon">3</div>
-                  <span><strong>Launch Dev Server:</strong><br><code>uvicorn main:app --reload</code></span>
+                  <div class="list-icon">📖</div>
+                  <span>Provides automatic interactive API documentation.</span>
                 </li>
                 <li>
-                  <div class="list-icon">4</div>
-                  <span><strong>Open Interactive Docs:</strong><br>Navigate to <code>http://localhost:8000/docs</code></span>
+                  <div class="list-icon">🧩</div>
+                  <span>Its modular structure makes applications easy to maintain and scale.</span>
+                </li>
+                <li>
+                  <div class="list-icon">🚀</div>
+                  <span>Suitable for modern, AI/ML, and microservice-based applications.</span>
                 </li>
               </ul>
             </div>
 
-            <!-- Best Practices for Interns -->
+            <!-- Production Roadmap Card -->
             <div class="card">
-              <h3 class="card-title" style="color: var(--accent-purple); margin-bottom: 1rem;">⭐ Mentor's Tips for Success</h3>
-              <ul class="custom-list">
-                <li>
-                  <div class="list-icon">✓</div>
-                  <span><strong>Read Error Logs:</strong> Always check terminal output before asking for help—Python tracebacks point to exact line numbers!</span>
+              <h3 class="card-title" style="color: var(--accent-purple); margin-bottom: 1rem;">🗺️ Production Roadmap</h3>
+              <ol class="custom-list" style="list-style: none; padding-left: 0; gap: 0.65rem;">
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">1. Build</strong> → Create API endpoints and business logic
                 </li>
-                <li>
-                  <div class="list-icon">✓</div>
-                  <span><strong>Write Clean Commits:</strong> Keep PRs small and focused on a single task.</span>
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">2. Validate</strong> → Add Pydantic models and error handling
                 </li>
-                <li>
-                  <div class="list-icon">✓</div>
-                  <span><strong>Ask Questions Early:</strong> If stuck for >20 mins, ping your mentor!</span>
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">3. Secure</strong> → Implement authentication and authorization
                 </li>
-              </ul>
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">4. Connect</strong> → Integrate database and external services
+                </li>
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">5. Test</strong> → Perform unit, API, and integration testing
+                </li>
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">6. Deploy</strong> → Containerize and deploy the FastAPI application
+                </li>
+                <li style="color: var(--text-main); font-size: 0.88rem;">
+                  <strong style="color: var(--primary-cyan);">7. Scale</strong> → Add caching, load balancing, monitoring, and cloud infrastructure
+                </li>
+              </ol>
             </div>
-          </div>
-
-          <div style="margin-top: 2rem; text-align: center;">
-            <h3 style="font-size: 1.5rem; font-weight: 700; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
-              Welcome to the Team! Let's Build Great Backend Systems 🚀
-            </h3>
-            <p style="color: var(--text-sub); font-size: 0.95rem; margin-top: 0.4rem;">
-              Ready for Q&A and environment setup!
-            </p>
           </div>
         </div>
+      </section>
 
-        <div class="speaker-note-data" hidden>
-          <strong>🎙️ Mentor Speaking Script (Slide 10):</strong><br>
-          "Here is your Day 1 action plan. We'll set up your local Python environment together, clone our codebase, run Uvicorn, and open `/docs`. Remember: as an intern, asking questions when you're blocked is encouraged. Welcome aboard!"
+      <!-- ================= SLIDE 11: Clean Minimal Thank You ================= -->
+      <section class="slide" id="slide-11">
+        <div class="slide-body" style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; text-align: center;">
+          <span class="slide-tag" style="margin-bottom: 1.5rem;">Presentation Closing</span>
+          <h1 class="slide-title" style="font-size: 5rem; font-weight: 900; letter-spacing: -0.04em;">
+            <span class="highlight">Thank You!</span> 🙏
+          </h1>
         </div>
       </section>
 
     </div>
   </main>
-
-  <!-- Presenter Speaker Notes Drawer -->
-  <aside class="notes-panel visible" id="notesPanel">
-    <div class="notes-title">🎙️ Mentor Speaking Notes (Visible during presentation)</div>
-    <div class="notes-content" id="notesContent">Speaker notes will appear here...</div>
-  </aside>
 
   <!-- Slide Grid Overview Drawer Modal -->
   <div class="modal-overlay" id="overviewModal">
@@ -660,7 +697,7 @@ app = FastAPI(title=<span class="token-string">"Internship Task API"</span>)
 
     <!-- Slide Counter on Left -->
     <div class="slide-indicator" id="slideIndicator">
-      Slide <span id="currentSlideNum">1</span> / <span id="totalSlidesNum">10</span>
+      Slide <span id="currentSlideNum">1</span> / <span id="totalSlidesNum">11</span>
     </div>
 
     <!-- Prominent Centered Large Navigation Buttons -->

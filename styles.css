@@ -1,6 +1,6 @@
 /* ==========================================================================
    Modern Interactive Slide Deck - Backend Development with Python & FastAPI
-   Design System: Dark Glassmorphism, Light/Brightness Mode, Vibrant Accents
+   Design System: Dark Glassmorphism, High-Contrast Light Mode, Vibrant Accents
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap');
@@ -11,6 +11,9 @@
   --bg-slide: #0f1423;
   --bg-card: rgba(22, 28, 48, 0.65);
   --bg-card-hover: rgba(30, 38, 66, 0.85);
+  --bg-container: rgba(15, 20, 35, 0.9);
+  --bg-input: #0d111a;
+  --bg-output: #080a10;
   --glass-border: rgba(255, 255, 255, 0.1);
   --glass-border-bright: rgba(0, 242, 254, 0.3);
   
@@ -38,42 +41,123 @@
   --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Light / High-Brightness Mode Overrides */
+/* ==========================================================================
+   Light / High-Brightness Mode Overrides - High Contrast & Crisp Legibility
+   ========================================================================== */
 body.light-mode {
   --bg-dark: #f8fafc;
   --bg-slide: #ffffff;
-  --bg-card: rgba(255, 255, 255, 0.85);
-  --bg-card-hover: rgba(241, 245, 249, 0.95);
+  --bg-card: #ffffff;
+  --bg-card-hover: #f1f5f9;
+  --bg-container: #f1f5f9;
+  --bg-input: #ffffff;
+  --bg-output: #f8fafc;
   --glass-border: rgba(0, 0, 0, 0.12);
   --glass-border-bright: rgba(2, 132, 199, 0.4);
 
   --text-main: #0f172a;
-  --text-sub: #475569;
+  --text-sub: #334155;
   --text-muted: #64748b;
 
   --primary-cyan: #0284c7;
   --primary-blue: #2563eb;
+  --accent-emerald: #059669;
+  --accent-purple: #7c3aed;
+  --accent-amber: #d97706;
+  --accent-rose: #e11d48;
   --gradient-main: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
 }
 
 body.light-mode .top-nav,
 body.light-mode .bottom-bar {
-  background: rgba(255, 255, 255, 0.88);
-  border-color: rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
 }
 
-body.light-mode .code-window {
-  background: #1e293b;
-  border-color: rgba(0, 0, 0, 0.2);
+body.light-mode .card {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+body.light-mode .card:hover {
+  background: #f8fafc;
+  border-color: var(--primary-cyan);
+  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.15);
+}
+
+body.light-mode .banner-flow-card {
+  background: rgba(2, 132, 199, 0.08) !important;
+  border-color: rgba(2, 132, 199, 0.3) !important;
+  color: #0f172a !important;
+}
+
+body.light-mode .banner-flow-card span {
+  color: #0f172a !important;
+}
+
+body.light-mode .arch-diagram {
+  background: #f1f5f9;
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+body.light-mode .arch-node {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.12);
+  color: #0f172a;
+}
+
+body.light-mode .arch-node.highlighted {
+  border-color: var(--primary-cyan);
+  box-shadow: 0 0 20px rgba(2, 132, 199, 0.25);
+}
+
+body.light-mode .comp-table th {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+body.light-mode .comp-table td {
+  color: #1e293b;
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .api-tester-container {
+  background: #f8fafc;
+  border-color: rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+
+body.light-mode .panel-header {
+  color: #0f172a;
+}
+
+body.light-mode .json-editor {
+  background: #ffffff;
+  color: #0284c7;
+  border-color: rgba(0, 0, 0, 0.18);
+}
+
+body.light-mode .api-response-box {
+  background: #f1f5f9;
+  color: #047857;
+  border-color: rgba(0, 0, 0, 0.18);
 }
 
 body.light-mode .notes-panel {
   background: rgba(255, 255, 255, 0.96);
   border-top-color: var(--primary-cyan);
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
 }
 
 body.light-mode .modal-overlay {
   background: rgba(255, 255, 255, 0.95);
+}
+
+body.light-mode .slide-thumb {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.12);
 }
 
 /* Reset & Base */
@@ -386,6 +470,15 @@ html, body {
   line-height: 1.55;
 }
 
+/* Banner Flow Card for System & Request Architecture */
+.banner-flow-card {
+  background: var(--bg-container);
+  border: 1px solid var(--glass-border-bright);
+  border-radius: 16px;
+  padding: 1rem 1.5rem;
+  text-align: center;
+}
+
 /* Bullet List Styling */
 .custom-list {
   list-style: none;
@@ -422,7 +515,7 @@ html, body {
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-  background: rgba(15, 20, 35, 0.9);
+  background: var(--bg-container);
   border: 1px solid var(--glass-border);
   padding: 1.75rem;
   border-radius: 20px;
@@ -599,7 +692,7 @@ pre code {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.5rem;
-  background: rgba(15, 20, 35, 0.9);
+  background: var(--bg-container);
   border: 1px solid var(--glass-border);
   border-radius: 16px;
   padding: 1.5rem;
@@ -633,7 +726,7 @@ pre code {
 .json-editor {
   width: 100%;
   height: 180px;
-  background: #0d111a;
+  background: var(--bg-input);
   border: 1px solid var(--glass-border);
   border-radius: 8px;
   padding: 0.85rem;
@@ -668,7 +761,7 @@ pre code {
 .api-response-box {
   width: 100%;
   height: 180px;
-  background: #080a10;
+  background: var(--bg-output);
   border: 1px solid var(--glass-border);
   border-radius: 8px;
   padding: 0.85rem;
@@ -791,9 +884,7 @@ pre code {
   font-weight: 600;
 }
 
-/* ==========================================================================
-   Bottom Navigation Footer - Centered, Prominent Large Buttons
-   ========================================================================== */
+/* Bottom Navigation Footer - Centered, Prominent Large Buttons */
 .bottom-bar {
   position: fixed;
   bottom: 0;
